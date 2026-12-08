@@ -52,3 +52,7 @@ updates:
       timezone: Europe/London
     labels:
       - dependencies
+    groups:
+      actions:
+        patterns:
+          - "*"
