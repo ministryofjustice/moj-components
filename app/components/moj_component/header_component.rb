@@ -31,8 +31,8 @@ module MojComponent
       end
 
       def call
-        tag.li class: "moj-header__navigation-item" do
-          link_to(text, href, class: "moj-header__navigation-link", aria: current_override, **options)
+        tag.li class: "moj-header__nav-list-item" do
+          link_to(text, href, class: "moj-header__link", aria: current_override, **options)
         end
       end
 
