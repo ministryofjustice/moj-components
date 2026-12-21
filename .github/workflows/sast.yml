@@ -8,7 +8,7 @@ permissions: {}
 
 jobs:
   run-sast-tooling:
-    uses: ministryofjustice/laa-reusable-github-actions/.github/workflows/sast.yml@b5dea0b915de80b882754558754e1438a1775531 # main as of 28/10/2026
+    uses: ministryofjustice/laa-reusable-github-actions/.github/workflows/sast.yml@8ba147bb28eee2430d0501c836c86da38f9a703f # main as of 28/10/2026
     permissions:
       actions: read
       id-token: write
