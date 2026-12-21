@@ -1,5 +1,11 @@
 ## [Unreleased]
 
+### Breaking changes
+- Update gem to support moj-frontend v13.x
+
+  This updates the CSS to be compatible with the new, v13+, of moj-frontend
+
+### Updates
 - Add devsecops pre commit hooks
 
 ## [0.3.0] - 2026-09-30
