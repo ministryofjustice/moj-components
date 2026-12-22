@@ -18,16 +18,16 @@ RSpec.describe MojComponent::HeaderComponent, type: :component do
     it "renders the organisation link and navigation items" do
       expect(content).to have_link("Organisation name",
                                    href: "heading_url",
-                                   class: "moj-header__link moj-header__link--organisation-name")
+                                   class: "moj-header__organisation-name moj-header__link")
       expect(content).to have_link("Service name",
                                    href: "service_url",
-                                   class: "moj-header__link moj-header__link--service-name")
+                                   class: "moj-header__service-name moj-header__link")
       expect(content).to have_link("Nav item 1",
                                    href: "nav1-url",
-                                   class: "moj-header__navigation-link")
+                                   class: "moj-header__link")
       expect(content).to have_link("Nav item 2",
                                    href: "nav2-url",
-                                   class: "moj-header__navigation-link")
+                                   class: "moj-header__link")
     end
   end
 
@@ -59,7 +59,7 @@ RSpec.describe MojComponent::HeaderComponent, type: :component do
     it "sets target and rel attributes on organisation link" do
       expect(content)
         .to have_css(
-          "a.moj-header__link.moj-header__link--organisation-name[target='_blank'][rel*='noopener']",
+          "a.moj-header__link.moj-header__organisation-name[target='_blank'][rel*='noopener']",
           text: "Organisation name",
         )
     end
@@ -75,7 +75,7 @@ RSpec.describe MojComponent::HeaderComponent, type: :component do
 
     it "adds aria-current on the current item link" do
       expect(content)
-        .to have_css("a.moj-header__navigation-link[aria-current='page']", text: "Nav item 1")
+        .to have_css("a.moj-header__link[aria-current='page']", text: "Nav item 1")
     end
   end
 
@@ -88,7 +88,7 @@ RSpec.describe MojComponent::HeaderComponent, type: :component do
 
     it "applies the options to the link" do
       expect(content)
-        .to have_css("a.moj-header__navigation-link#first-item[data-test='test']", text: "Nav item")
+        .to have_css("a.moj-header__link#first-item[data-test='test']", text: "Nav item")
     end
   end
 end
